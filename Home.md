@@ -11,4 +11,4 @@
 
 * **Zheming Gao**
 
-> Hello, my name is Zheming Gao. Currently, I am a graduate student of Computer Science in Northeastern University (SV campus). I hope after taking this course, I can learn some of the knowledge and techniques of web page production and become a professional web page creator.
+> Hello, my name is Zheming Gao. Currently, I am a graduate student of Computer Science in Northeastern University (SV campus). I hope after taking this course, I can learn some of the knowledge and techniques of web page production and become a professional web page creator. Hope we will have a fulfilling but happy summer.
