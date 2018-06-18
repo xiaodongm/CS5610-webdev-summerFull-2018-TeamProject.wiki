@@ -1,0 +1,15 @@
+# Design Description
+
+![UML class diagram](https://github.com/xiaodongm/CS5610-webdev-summerFull-2018-TeamProject/blob/master/Diagrams/UML%20Diagram.jpeg)
+
+![Sequence diagram](https://github.com/xiaodongm/CS5610-webdev-summerFull-2018-TeamProject/blob/master/Diagrams/Sequence%20Diagram.jpg)
+
+This diagram captures our design of the user, domain objects and their relationships. In this UML diagram, we have four user roles in addition to admin and anonymous users. The User class is the base class for all users, Administrator is derived from the User class and has the ability to administer all entities of the application including other users, domain objects and relations. Anonymous users are able to browse the website without login. Register and login is required only if user identity is needed to be associated with an event. Each registered user has their own profile with personal information. Also, the navigation and user interface will adapt depending on whether a user is logged in or not. Our web application will provide user management functionality that allow users to register, login, logout and visit their profile.
+
+Consumer and Provider are another two generalization classes from User class. Consumers are able to request friend, unfriend and block other users. A consumer can become either an event organizer or an event attendee at any one time. An organizer has the ability to CRUD event domain object and attendees can review, join or quit events.
+
+A provider is either an equipment dealer or a site manager. An equipment dealer can CRUD camping equipment information available for events. A site manager can CRUD camping site information. A detailed description is provided for any equipment, site and event domain object and users can choose to add a Review for an Event.
+
+Users are able to search for camping sites location, weather data through APIs and choose rental equipment for events. Organizer and Event have a OneToMany and composition relationship. An organizer can create multiple events, if an organizer is deleted, the events he created is also deleted. Attendee and event have a ManyToMany relationship, multiple attendee can join multiple events. Event has an aggregation relationship to CampingSite and CampingEquipment, if the event is deleted CampingSite and CampingEquipment still exist. Event also has a composition relationship with Review, Description and Enrollment, if an event is deleted, these objects are also deleted. If a consumer is deleted, his enrollment is also deleted(composition), but his reviews still exists(aggregation). Also, if a user is deleted, his profile is deleted, too.
+
+EventType is an enumeration defining the type and difficulty level of an event. Event organizers can set their event types and other users can use this information to filter and search events.
