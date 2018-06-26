@@ -42,7 +42,7 @@ https://www.ean.com/solutions/api
 
 ---
 
-## Topic 3 - Travel Planing, Resource Sharing Service
+## Topic 3 - Travel Planning, Resource Sharing Service
 
 * **Problem Statement:**
 
