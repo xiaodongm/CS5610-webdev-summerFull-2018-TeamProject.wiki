@@ -1,1 +1,27 @@
-To be continued
+## User ROLE 1 - 'Attendee' : alice/alice (username/password)
+This user has a role o 'Attendee'. Once logged in as this user, you will be redirected to this user's profile page. Inside profile page, if you click on 'personal info' tab, you will see this user's personal information such as Username, Firstname, Lastname, DataOfBirth, Phone, Email and Address. You will also be able to edit each field of this user's personal information except Username. Click on the 'Save' button will update changeds, click on the 'Delete Account' button will open a modal window with message asking if you are willing to proceed with deleting this account, click on 'delete' will delete this user's account, click on cancel will close the modal window without deleting user's account.
+
+A 'Switch Role' dropdown box inside profile page will allow you to switch this user's role between 'Attendee' and 'Organizer'.
+
+Clicking on 'Attended Events' tab will show a list of events this user has attended when this user was in 'Attendee' role, clicking on the 'unenroll' button will unenroll this user from that particular event. Clicking on the title of a event will redirect to the detail page of that event. Inside event detail page, you will be able to see the event organizer's information, photos, descriptions, attendees, discussions start and end time of this event as well as the site and equipment rental reservavtions of this event.
+
+Clicking on 'Organized Events' tab will show a list of events this user has organized when this user is in 'Organizer' role. Clicking on the delete icon on event card will delete this event, clicking on the edit icon on event card will redirect to the edit page of this event, inside event edit page, you will be able to edit each aspect of this event as well as adding target site and equipment rentals.
+
+Clicking on 'Following' tab will show a list of users this user has followed, clicking on the 'unfollow' button will unfollow that user, clicking on that user's name will redirect to that user's profile, inside that user's profile you will be able to see information related to that user except that user's personal information.
+
+Clicking on the 'Discussions' tab will show a list of discussions this user has posted or replyed. Clicking on the 'delete' button will delete this discussion post.
+
+Clicking on 'Attend a new event' in profile page will redirect user to a event list page which renders three lists of events base on the event level. Clicking on the features tag close to the top of that page will filter events base on selected tags. On the event card user will find photos and basic information about this event.User will have access to events'detals page from clicking on the event title, to organizer's profile from clicking on the organizer's photo.
+
+From the navigation links show as '...' on the navigation bar, user will be able to navigate to camping site search page, inside which will show a list of features camping sites posted by our 'Site Managers', a search bar is also available if user want to search more camping sites that are not featured by our website. User is also able to navigate to a equipment list page from navigation links, inside equipment list page, user will see a list of camping equipments posted by our 'Equipment Dealers' that are available for rental.
+
+
+## User ROLE 2 - 'Organizer': bob/bob (username/password) 
+
+## User ROLE 3 - 'Site Manager' : charlie/charlie (username/password)
+
+## User ROLE 4 - 'EquipmentDealer' : dan/dan (username/password)
+
+## Admin User admin/admin (username/password)
+
+## Anonymous User
