@@ -34,6 +34,9 @@ Clicking on 'Post a new event' in profile page will redirect user to a event cre
 From the navigation links show as '...' on the navigation bar, user will be able to navigate to camping site search page, inside which will show a list of features camping sites posted by our 'Site Managers', a search bar is also available if user want to search more camping sites that are not featured by our website. User is also able to navigate to a equipment list page from navigation links, inside equipment list page, user will see a list of camping equipments posted by our 'Equipment Dealers' that are available for rental.
 
 ## User ROLE 3 - 'Site Manager' : charlie/charlie (username/password)
+This user has a role o 'Site Manager'. Once logged in as this user, you will be redirected to this user's profile page. Inside profile page, if you click on 'personal info' tab, you will see this user's account type is an organization account, and information such as Username, Organizatioin name, Organization Address, Phone, Email and serviceType is shown. You will also be able to edit each field of this user's personal information except Username and service type. An organization user can not switch role once registered. Click on the 'Save' button will update changeds, click on the 'Delete Account' button will open a modal window with message asking if you are willing to proceed with deleting this account, click on 'delete' will delete this user's account, click on cancel will close the modal window without deleting user's account.
+
+Clicking on the 'Site List' tab will show a list of camping sites this user has posted.
 
 ## User ROLE 4 - 'EquipmentDealer' : dan/dan (username/password)
 
