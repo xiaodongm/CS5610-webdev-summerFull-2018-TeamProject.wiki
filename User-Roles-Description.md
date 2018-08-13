@@ -78,3 +78,10 @@ Clicking on 'More info' link on the 'Rental' card will open a panel on the right
 
 
 ## Anonymous User
+This user is an 'Anonymous' user. An anonymous user is able to explore most content of this web application without creating an account or login. An Anonymous user will land on the home page which shows a list of events other users have posted. Anonymous use is able to click on 'Sign up' link on navbar to create an account. Clicking on 'Get Started' button in home page will redirecte user to an event list page which shows three lists of events base on event level. 
+
+By clicking on features tag, user is able to filter events base on personal interests. Clicking on an organizer's profile photo will take user to the organizer's profile, use is able to view information related to the origanizer except personal information. Clicking on the event name on the event card will take user to the event detail page which shows information about an event including organizer info, photo, target site location, equipments, attendees.
+
+From the navigation links show as '...' on the navigation bar, anonymous user is also able to navigate to camping site search page, inside which will show a list of features camping sites posted by our 'Site Managers', a search bar is also available if user want to search more camping sites that are not featured by our website. User is also able to navigate to a equipment list page from navigation links, inside equipment list page, user will see a list of camping equipments posted by our 'Equipment Dealers' that are available for rental.
+
+User is only required to login if user is willing to enroll in an event, create any event post, campsite post or equipment post, edit information, follow other user or participate in discussions.
