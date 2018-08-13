@@ -64,5 +64,7 @@ Clicking on 'More info' link on the 'User' card will open a panel on the right s
 
 Clicking on 'More info' link on the 'Event' card will open a panel on the right side of admin page which has four tabs including three event lists base on event level and a create new event form. Each level tab will show the current number of events of that particular level. Clicking on each event level tab will show a list of even of that level and further click on the event title will open a form for admin user to edit information of an event. Clicking on update button will update an event's information and clicking on delete button will delete an event. In the 'create new event' tab, admin user is able to create an new event by entering basic information.
 
+Clicking on 'More info' link on the 'Equipment' card will open a panel on the right side of admin page which has two tab including an equipment dealer tab and a create new event form. Clicking the equipment dealer tab will show a list of equipment dealers, clicking on the username of an equipment dealer will show a list of equipments which the current dealer has posted, further click on the name of an equipment will open a form for admin user to edit information of an equipment. Clicking on update button will update an equipment's information anc clicking on delete button will delete an equipment post. In the 'create new equipment' tab, admin user is able to create an new equipment by entering basic information.
+
 
 ## Anonymous User
