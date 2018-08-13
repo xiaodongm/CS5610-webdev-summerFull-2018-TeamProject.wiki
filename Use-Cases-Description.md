@@ -1,1 +1,7 @@
-To be continued
+## Use Case 1 - a user related to another user
+To test a user related to another user, first login as an user, clicking on another user's profile photo to navigate to another user's profile. A 'Follow' button inside other user's profile will allow user to follow another. After following another user, inside a user's own profile, user will see a list of all other users this user has followed, and user is able to view the profile of his followed users and 'un-follow' them by clicking on 'un-follow' button. 
+
+Another case is if a user enrolled in another user's event, this user will show as attendee inside that organizer's event detail page. If a user participated in discussion or replyed to another user's discussion, their posts will show in the event detail page as well as in user's profile page.
+
+## Use Case 2 - a user searches for list of domain objects that match a criteria
+To test a user searches for list of domain objects that match a criteria. From the navigation menu show as '...' on navigation bar, navigate to camping site search page. A search bar is available inside this page which allow user to enter a name or a state or both to search camping grounds match entered information, once search is completed, results will show as a list below and user is able to click on each result to navigate to the detail page and view more details of a particular search result.
