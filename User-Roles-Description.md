@@ -21,7 +21,7 @@ This user has a role of 'Organizer'. Once logged in as this user, you will be re
 
 A 'Switch Role' dropdown box inside profile page will allow you to switch this user's role between 'Attendee' and 'Organizer'.
 
-Clicking on 'Organized Events' tab will show a list of events this user has organized when this user is in 'Organizer' role. Clicking on the delete icon on event card will delete this event, clicking on the edit icon on event card will redirect to the edit page of this event, inside event edit page, you will be able to edit each aspect of this event as well as adding target site and equipment rentals.
+Clicking on 'Organized Events' tab will show a list of events this user has organized when this user is in 'Organizer' role. Clicking on the delete icon on event card will delete this event if user has removed reservations and rentals related to this event, deleting this event will also delete related enrollments. Clicking on the edit icon on event card will redirect to the edit page of this event, inside event edit page, you will be able to edit each aspect of this event as well as adding target site and equipment rentals.
 
 Clicking on 'Attended Events' tab will show a list of events this user has attended when this user was in 'Attendee' role, clicking on the 'unenroll' button will unenroll this user from that particular event. Clicking on the title of a event will redirect to the detail page of that event. Inside event detail page, you will be able to see the event organizer's information, photos, descriptions, attendees, discussions start and end time of this event as well as the site and equipment rental reservavtions of this event.
 
